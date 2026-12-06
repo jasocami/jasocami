@@ -107,4 +107,6 @@ more open-source.
 
 <a href="https://ko-fi.com/jasocami"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" /></a>
 
+<a href="https://buymeacoffee.com/jasocami"><img src="assets/bmc-yellow-button.svg" alt="Support me on Buy Me a Coffee" /></a>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="" width="100%" />
